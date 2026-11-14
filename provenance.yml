@@ -8,6 +8,12 @@ artifacts:
   authentication/amazon-kinesis-firehose-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-kinesis-firehose-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-kinesis-firehose-delivery-streams-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-kinesis-firehose-delivery-streams-api
@@ -20,6 +26,21 @@ artifacts:
   collections/amazon-kinesis-firehose.postman_collection.json:
     method: derived
     evidence: openapi/amazon-kinesis-firehose
+  compliance/amazon-kinesis-firehose-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-kinesis-firehose-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-kinesis-firehose-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-kinesis-firehose-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-kinesis-firehose-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/amazon-kinesis-firehose-delivery-stream-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -29,6 +50,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-kinesis-firehose-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -41,13 +65,31 @@ artifacts:
   json-schema/amazon-kinesis-firehose-delivery-stream-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-list-tags-for-delivery-stream-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-list-tags-for-delivery-stream-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-start-delivery-stream-encryption-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-start-delivery-stream-encryption-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-stop-delivery-stream-encryption-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-kinesis-firehose-stop-delivery-stream-encryption-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-structure/amazon-kinesis-firehose-delivery-stream-structure.json:
     method: unknown
     evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -116,26 +158,52 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-kinesis-firehose-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-kinesis-firehose-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-kinesis-firehose-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-kinesis-firehose-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-kinesis-firehose-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-kinesis-firehose-delivery-streams-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-kinesis-firehose-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-kinesis-firehose-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-kinesis-firehose-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-kinesis-firehose-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
   postman/amazon-kinesis-firehose-delivery-streams-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-kinesis-firehose-delivery-streams-api
+  privacy/amazon-kinesis-firehose-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-kinesis-firehose-rate-limits.yml:
+    method: searched
+    evidence: declared in the artifact
+  regulatory/amazon-kinesis-firehose-regulatory-posture.yml:
+    method: unknown
+    evidence: no authorship recorded
+  rules/amazon-kinesis-firehose-jsonschema-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
-  rules/amazon-kinesis-firehose-jsonschema-spectral-rules.yml:
+  rules/amazon-kinesis-firehose-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-kinesis-firehose-spectral-rules.yml:
@@ -150,12 +218,43 @@ artifacts:
   security/amazon-kinesis-firehose-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-kinesis-firehose-create-delivery-stream.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-kinesis-firehose-manage-encryption.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-kinesis-firehose-put-records.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-kinesis-firehose-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/firehose-2015-08-04.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/firehose/service/2015-08-04/firehose-2015-08-04.json
+      (sha256 467874a2c6ed, fetched 2026-11-11T21:11:21+00:00)
+  terms/amazon-kinesis-firehose-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-kinesis-firehose-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-kinesis-firehose-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-kinesis-firehose-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-kinesis-firehose-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-kinesis-firehose-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-kinesis-firehose-well-known.yml:
     method: unknown
     evidence: no authorship recorded

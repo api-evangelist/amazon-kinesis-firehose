@@ -1,9 +1,9 @@
 name: Amazon Kinesis Data Firehose
-description: Amazon Kinesis Data Firehose is the easiest way to reliably load streaming data into data
-  lakes, data stores, and analytics services. It can capture, transform, and deliver streaming data to
-  Amazon S3, Amazon Redshift, Amazon OpenSearch Service, Splunk, and any custom HTTP endpoint. It is a
-  fully managed service that automatically scales to match the throughput of your data and requires no
-  ongoing administration.
+
+description: Amazon Kinesis Data Firehose is the easiest way to reliably load streaming data into data lakes, data stores, and analytics services.
+  It can capture, transform, and deliver streaming data to Amazon S3, Amazon Redshift, Amazon OpenSearch Service, Splunk, and any custom HTTP
+  endpoint. It is a fully managed service that automatically scales to match the throughput of your data and requires no ongoing administration.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -16,7 +16,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -24,53 +26,87 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/kinesis/data-firehose/
+
 created: '2024-01-15'
+
 modified: '2026-09-16'
-apis:
-- aid: amazon-kinesis-firehose:amazon-kinesis-firehose-delivery-streams-api
-  name: Amazon Kinesis Data Firehose Delivery Streams API
-  description: Firehose delivery stream management
-  humanURL: https://aws.amazon.com/kinesis/data-firehose/
-  baseURL: https://firehose.amazonaws.com
-  tags:
-  - Delivery Streams
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-kinesis-firehose-delivery-streams-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/firehose/
-  - type: Pricing
-    url: https://aws.amazon.com/kinesis/data-firehose/pricing/
-  - type: GettingStarted
-    url: https://aws.amazon.com/kinesis/data-firehose/getting-started/
-  - type: FAQ
-    url: https://aws.amazon.com/kinesis/data-firehose/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-kinesis-firehose-delivery-stream-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-kinesis-firehose-context.jsonld
-- aid: amazon-kinesis-firehose:amazon-kinesis-firehose-operations-api
-  name: Amazon Kinesis Data Firehose Kinesis Firehose Operations API
-  description: >-
-    The Kinesis Firehose Operations API from Amazon Kinesis Data Firehose — 3 operation(s) for kinesis
-    firehose operations.
-  humanURL: https://aws.amazon.com/kinesis/data-firehose/
-  baseURL: https://firehose.amazonaws.com
-  tags:
-  - Kinesis Firehose Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-kinesis-firehose-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
+tags:
+- Analytics
+- Amazon Web Services
+- Data Delivery
+- Streaming
+tags_raw:
+- Analytics
+- AWS
+- Data Delivery
+- Streaming
+
 common:
+- type: Spectral
+  url: rules/amazon-kinesis-firehose-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-kinesis-firehose-rules.yml
+- type: Spectral
+  url: rules/amazon-kinesis-firehose-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-kinesis-firehose-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-kinesis-firehose-data-model.yml
+- type: CLI
+  url: cli/amazon-kinesis-firehose-cli.yml
+- type: Conventions
+  url: conventions/amazon-kinesis-firehose-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Lifecycle
+  url: lifecycle/amazon-kinesis-firehose-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-kinesis-firehose-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-kinesis-firehose-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-kinesis-firehose-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-kinesis-firehose-security.txt
+- type: WellKnown
+  url: well-known/amazon-kinesis-firehose-well-known.yml
+- type: Hosts
+  url: hosts/amazon-kinesis-firehose-hosts.yml
+- type: IntegrationEdges
+  url: integrations/amazon-kinesis-firehose-integration-edges.yml
+- type: Vendors
+  url: vendors/amazon-kinesis-firehose-vendors.yml
+- type: SDKs
+  url: packages/amazon-kinesis-firehose-packages.yml
+- type: Packages
+  url: packages/amazon-kinesis-firehose-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Pricing
+  url: https://aws.amazon.com/firehose/pricing/
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-kinesis-firehose-plans-pricing.yml
 - type: RateLimits
@@ -118,23 +154,19 @@ common:
 - type: Features
   data:
   - name: Zero Administration
-    description: Fully managed service that automatically scales to match data throughput with no ongoing
-      administration.
+    description: Fully managed service that automatically scales to match data throughput with no ongoing administration.
   - name: Data Transformation
     description: Transform streaming data using AWS Lambda before delivering to destinations.
   - name: Multiple Destinations
-    description: Deliver data to Amazon S3, Redshift, OpenSearch Service, Splunk, Datadog, and custom
-      HTTP endpoints.
+    description: Deliver data to Amazon S3, Redshift, OpenSearch Service, Splunk, Datadog, and custom HTTP endpoints.
   - name: Format Conversion
-    description: Automatically convert data formats such as JSON to Apache Parquet or Apache ORC before
-      storing in S3.
+    description: Automatically convert data formats such as JSON to Apache Parquet or Apache ORC before storing in S3.
   - name: Data Compression
     description: Compress data using GZIP, ZIP, or Snappy before delivering to S3 to reduce storage costs.
 - type: UseCases
   data:
   - name: Log Analytics
-    description: Stream application and infrastructure logs to Amazon OpenSearch Service for real-time
-      analysis.
+    description: Stream application and infrastructure logs to Amazon OpenSearch Service for real-time analysis.
   - name: Clickstream Analytics
     description: Capture website clickstream data and deliver to data lakes for behavioral analysis.
   - name: IoT Data Ingestion
@@ -157,19 +189,64 @@ common:
   url: rules/amazon-kinesis-firehose-spectral-rules.yml
 - type: Vocabulary
   url: vocabulary/amazon-kinesis-firehose-vocabulary.yaml
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
-tags:
-- Analytics
-- Amazon Web Services
-- Data Delivery
-- Streaming
-tags_raw:
-- Analytics
-- AWS
-- Data Delivery
-- Streaming
+- type: UsageTerms
+  url: terms/amazon-kinesis-firehose-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-kinesis-firehose-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-kinesis-firehose-compliance.yml
+
+apis:
+- aid: amazon-kinesis-firehose:amazon-kinesis-firehose-delivery-streams-api
+  name: Amazon Kinesis Data Firehose Delivery Streams API
+  description: Firehose delivery stream management
+  humanURL: https://aws.amazon.com/kinesis/data-firehose/
+  baseURL: https://firehose.amazonaws.com
+  tags:
+  - Delivery Streams
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-kinesis-firehose-delivery-streams-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/firehose/
+  - type: Pricing
+    url: https://aws.amazon.com/kinesis/data-firehose/pricing/
+  - type: GettingStarted
+    url: https://aws.amazon.com/kinesis/data-firehose/getting-started/
+  - type: FAQ
+    url: https://aws.amazon.com/kinesis/data-firehose/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-delivery-stream-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-kinesis-firehose-context.jsonld
+- aid: amazon-kinesis-firehose:amazon-kinesis-firehose-operations-api
+  name: Amazon Kinesis Data Firehose Kinesis Firehose Operations API
+  description: The Kinesis Firehose Operations API from Amazon Kinesis Data Firehose — 3 operation(s) for kinesis firehose operations.
+  humanURL: https://aws.amazon.com/kinesis/data-firehose/
+  baseURL: https://firehose.amazonaws.com
+  tags:
+  - Kinesis Firehose Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-kinesis-firehose-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-list-tags-for-delivery-stream-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-list-tags-for-delivery-stream-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-start-delivery-stream-encryption-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-stop-delivery-stream-encryption-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-start-delivery-stream-encryption-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-kinesis-firehose-stop-delivery-stream-encryption-output-schema.json
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 8
+  pass: local-v6
