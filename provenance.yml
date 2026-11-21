@@ -89,7 +89,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -161,6 +161,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-kinesis-firehose-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -179,6 +182,12 @@ artifacts:
   openapi/amazon-kinesis-firehose-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-kinesis-firehose-delivery-streams-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-kinesis-firehose-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/amazon-kinesis-firehose-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -228,9 +237,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/amazon-kinesis-firehose-put-records.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/amazon-kinesis-firehose-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/firehose-2015-08-04.json:
